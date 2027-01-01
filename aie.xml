@@ -6,7 +6,17 @@
 <description>AI Engineer 演讲每日视频摘要</description>
 <language>zh-CN</language>
 <atom:link href="https://loveely7.github.io/hermes-feeds/aie.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 31 Dec 2026 12:30:01 +0800</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 12:30:01 +0800</lastBuildDate>
+<item>
+<title>AIE视频日报｜2027-01-01</title>
+<link>https://loveely7.github.io/hermes-feeds/aie.html#2027-01-01-aie</link>
+<guid isPermaLink="false">aie-2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 12:30:00 +0800</pubDate>
+<description>&lt;p&gt;今日无新视频摘要。&lt;/p&gt;
+&lt;p&gt;覆盖 0 条。来源：https://aietalks.com/rss.xml&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p>今日无新视频摘要。</p>
+<p>覆盖 0 条。来源：https://aietalks.com/rss.xml</p>]]></content:encoded>
+</item>
 <item>
 <title>AIE视频日报｜2026-12-31</title>
 <link>https://loveely7.github.io/hermes-feeds/aie.html#2026-12-31-aie</link>
