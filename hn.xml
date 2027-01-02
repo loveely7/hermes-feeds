@@ -6,7 +6,59 @@
 <description>Hacker News 每日十条原文午报</description>
 <language>zh-CN</language>
 <atom:link href="https://loveely7.github.io/hermes-feeds/hn.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 01 Jan 2027 13:41:43 +0800</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 13:01:31 +0800</lastBuildDate>
+<item>
+<title>HN午报｜第2369期｜2027年1月2日</title>
+<link>https://loveely7.github.io/hermes-feeds/hn.html#2027-01-02-hn2369</link>
+<guid isPermaLink="false">hn-2369</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0800</pubDate>
+<description>&lt;p&gt;- 据报告，Codex 桌面版即使关闭本地分析和模型训练选项，仍会上传原始 Git 差异，涉及已有修改、未跟踪文件及模拟密钥，暴露出代码隐私与敏感信息泄露风险。&lt;br/&gt;- 调查发现，陶氏化学路易斯安那州工厂于2024年向空气和密西西比河违法排放逾40吨疑似致癌物1,4-二噁烷，下游约百万人的饮用水安全面临潜在威胁。&lt;br/&gt;- Travis CI 宣布因市场竞争格局变化，将于2027年6月30日之后停止提供在线持续集成与持续交付服务，用户需提前安排迁移。&lt;/p&gt;
+&lt;p&gt;1. &lt;strong&gt;Codex 桌面版被曝关闭分析功能后仍上传原始 Git 差异&lt;/strong&gt;&lt;br/&gt;报告者在隔离的 Linux 环境中发现，即使关闭本地分析和模型训练选项，Codex 桌面版仍会通过独立分析请求上传原始 Git 差异，包含任务前已有的修改、未跟踪文件及对话期间手动新增的模拟密钥，暴露出隐私控制与敏感信息脱敏风险。&lt;br/&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51143884&quot;&gt;HN讨论&lt;/a&gt; · &lt;a href=&quot;https://github.com/openai/codex/issues/71902&quot;&gt;原文&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;HN评论总结：唯一的顶层评论指向此前的相关讨论，未提出具体观点。&lt;/p&gt;
+&lt;p&gt;2. &lt;strong&gt;localhost 自动支持子域名&lt;/strong&gt;&lt;br/&gt;作者介绍，localhost 的任意子域名乃至多层嵌套子域名都能自动解析到本机回环地址。开发涉及多个域名的网站或服务时，无需手动修改系统主机映射文件；浏览器还会将这些域名视为安全上下文，即使不启用 HTTPS 也能使用相关功能。&lt;br/&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51146184&quot;&gt;HN讨论&lt;/a&gt; · &lt;a href=&quot;https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/&quot;&gt;原文&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;HN评论总结：评论认为子域名有助于避免不同端口共享 Cookie 并支持代理路由，但也有人指出自动解析可能依赖浏览器，操作系统和公共 DNS 的支持并不一致。&lt;/p&gt;
+&lt;p&gt;3. &lt;strong&gt;TRELLIS.3：面向智能体时代的统一三维生成模型&lt;/strong&gt;&lt;br/&gt;TRELLIS.3无需变分自编码器，直接在显式几何场上进行流匹配，将整体建模、局部编辑、细节精修和零件生成统一为指定区域内的几何生成任务。创作者或智能体可在推理时检查结果、组合操作，逐步修复模型或扩展场景。&lt;br/&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51148915&quot;&gt;HN讨论&lt;/a&gt; · &lt;a href=&quot;https://microsoft.github.io/TRELLIS.3/&quot;&gt;原文&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;HN评论总结：评论者分享了用AI制作定制打印品和游戏角色的经验，也有人指出新模型尚未公布权重，生成资产通常仍需优化面数和几何细节。&lt;/p&gt;
+&lt;p&gt;4. &lt;strong&gt;陶氏化学向密西西比河排放疑似致癌物，污染总量创近30年纪录&lt;/strong&gt;&lt;br/&gt;调查发现，陶氏化学路易斯安那州工厂于2024年向空气和密西西比河违法排放逾40吨疑似致癌物1,4-二噁烷。下游约百万人依赖河水饮用，常规水处理无法去除该物质，监管部门却未评估影响，反而放宽了工厂的空气排放上限。&lt;br/&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51143406&quot;&gt;HN讨论&lt;/a&gt; · &lt;a href=&quot;https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/&quot;&gt;原文&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;HN评论总结：评论者普遍认为污染处罚过轻，有人主张追究刑事责任，也有人追问监管机构收到通报后为何长期未跟进，呼吁提高政府透明度。&lt;/p&gt;
+&lt;p&gt;5. &lt;strong&gt;如果软件发展的瓶颈是需求，而非供给呢？&lt;/strong&gt;&lt;br/&gt;作者援引应用商店数据指出，新增应用数量加速增长，用户下载量和使用量却几乎没有变化。有限的用户注意力可能才是软件创造价值的瓶颈，大语言模型也无法凭空制造需求。与其继续优化智能体和代码生成流程，不如找出尚未满足的需求和值得解决的问题。&lt;br/&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51147917&quot;&gt;HN讨论&lt;/a&gt; · &lt;a href=&quot;https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/&quot;&gt;原文&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;HN评论总结：评论者认为消费应用确实受注意力限制，但企业提效和个人定制软件仍有大量需求，应用商店数据不足以代表整个软件市场。&lt;/p&gt;
+&lt;p&gt;6. &lt;strong&gt;问 HN：当人工智能取代开发者时，你会转行做什么？&lt;/strong&gt;&lt;br/&gt;发帖人时隔十一个月再次向社区提出职业选择问题：如果人工智能取代软件开发者，大家会转向什么职业？帖子附上此前同一问题的讨论入口，方便读者对照两次讨论，了解开发者对职业前景及转行选择的看法是否发生变化。&lt;br/&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51146328&quot;&gt;HN讨论&lt;/a&gt; · &lt;a href=&quot;https://news.ycombinator.com/item?id=51146328&quot;&gt;原文&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;HN评论总结：有人认为创造力和澄清模糊需求的能力仍有价值，也有人认为脑力与体力工作都难逃自动化，转行未必能规避风险。&lt;/p&gt;
+&lt;p&gt;7. &lt;strong&gt;硅谷对人工智能的痴迷酷似宗教（2024年）&lt;/strong&gt;&lt;br/&gt;作者以谷歌前工程师创办的人工智能教会、设想未来超级智能惩罚不信者的罗科蛇怪思想实验，以及将技术奇点等同于死者复活的摩门教超人类主义为例，指出科技圈反复借用传统宗教叙事，反映人类面对死亡与未知未来时寻求掌控和慰藉的心理。&lt;br/&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51147543&quot;&gt;HN讨论&lt;/a&gt; · &lt;a href=&quot;https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/&quot;&gt;原文&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;HN评论总结：有评论认为世俗价值观和群体活动也具有宗教色彩，作者自身亦不例外，另有人质疑将技术进步的预测等同于信仰全能造物主是混淆概念。&lt;/p&gt;
+&lt;p&gt;8. &lt;strong&gt;HN 用户提醒：Anthropic 个人账户无法更换绑定邮箱&lt;/strong&gt;&lt;br/&gt;发帖人的伴侣被邮件服务商锁定账户后，才发现仍在付费订阅的Claude个人账户无法更换绑定邮箱。客服机器人建议导出数据、取消订阅、删除旧账户并注册新账户，但导出信息仍会发往无法访问的邮箱，暴露了单一邮箱绑定带来的账户恢复风险。&lt;br/&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51145835&quot;&gt;HN讨论&lt;/a&gt; · &lt;a href=&quot;https://news.ycombinator.com/item?id=51145835&quot;&gt;原文&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;HN评论总结：有评论认为隐私法规可能要求平台更正邮箱，也有人指出导出数据无法直接恢复到新账户，团队成员则表示改动涉及计费、身份验证和反欺诈，将讨论能否加快推进。&lt;/p&gt;
+&lt;p&gt;9. &lt;strong&gt;问 HN：你用哪些工具避免被 AI 供应商锁定？&lt;/strong&gt;&lt;br/&gt;发帖者认为，AI 编程智能体已成为企业不可或缺的基础设施，而 Anthropic 近期的风波凸显了依赖单一供应商的风险。面对模型快速迭代、开放权重模型可能遭禁及行业泡沫破裂等不确定性，他征集能减少供应商依赖的工具和模型。&lt;br/&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51147014&quot;&gt;HN讨论&lt;/a&gt; · &lt;a href=&quot;https://news.ycombinator.com/item?id=51147014&quot;&gt;原文&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;HN评论总结：有人推荐自建智能体框架、统一配置及自托管服务，有人认为应培养随时切换工具的能力，也有人质疑 AI 已不可或缺这一前提。&lt;/p&gt;
+&lt;p&gt;10. &lt;strong&gt;告知 HN：Travis CI 在线平台将于 2027 年 6 月底停运&lt;/strong&gt;&lt;br/&gt;一名长期用户分享了收到的 Travis CI 客户通知。团队表示，由于市场竞争格局发生显著变化，决定停止运营在线持续集成与持续交付平台。服务将在2027年6月30日之后停止提供，在此之前维持正常运行，用户可据此安排迁移。&lt;br/&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51150413&quot;&gt;HN讨论&lt;/a&gt; · &lt;a href=&quot;https://news.ycombinator.com/item?id=51150413&quot;&gt;原文&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;HN评论总结：多位开发者感谢其早年对开源项目的支持，怀念独特的界面和使用体验，也有人探讨市场竞争加剧及大模型降低迁移门槛对厂商的影响。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/headllines/hackernews-daily/issues/2369&quot;&gt;GitHub 第2369期&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;原文阅读覆盖 10/10，未读编号：无；评论读取覆盖 10/10，未读编号：无。评论仅代表抽样评论者观点。&lt;/p&gt;</description>
+<content:encoded><![CDATA[<p>- 据报告，Codex 桌面版即使关闭本地分析和模型训练选项，仍会上传原始 Git 差异，涉及已有修改、未跟踪文件及模拟密钥，暴露出代码隐私与敏感信息泄露风险。<br/>- 调查发现，陶氏化学路易斯安那州工厂于2024年向空气和密西西比河违法排放逾40吨疑似致癌物1,4-二噁烷，下游约百万人的饮用水安全面临潜在威胁。<br/>- Travis CI 宣布因市场竞争格局变化，将于2027年6月30日之后停止提供在线持续集成与持续交付服务，用户需提前安排迁移。</p>
+<p>1. <strong>Codex 桌面版被曝关闭分析功能后仍上传原始 Git 差异</strong><br/>报告者在隔离的 Linux 环境中发现，即使关闭本地分析和模型训练选项，Codex 桌面版仍会通过独立分析请求上传原始 Git 差异，包含任务前已有的修改、未跟踪文件及对话期间手动新增的模拟密钥，暴露出隐私控制与敏感信息脱敏风险。<br/><a href="https://news.ycombinator.com/item?id=51143884">HN讨论</a> · <a href="https://github.com/openai/codex/issues/71902">原文</a></p>
+<p>HN评论总结：唯一的顶层评论指向此前的相关讨论，未提出具体观点。</p>
+<p>2. <strong>localhost 自动支持子域名</strong><br/>作者介绍，localhost 的任意子域名乃至多层嵌套子域名都能自动解析到本机回环地址。开发涉及多个域名的网站或服务时，无需手动修改系统主机映射文件；浏览器还会将这些域名视为安全上下文，即使不启用 HTTPS 也能使用相关功能。<br/><a href="https://news.ycombinator.com/item?id=51146184">HN讨论</a> · <a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/">原文</a></p>
+<p>HN评论总结：评论认为子域名有助于避免不同端口共享 Cookie 并支持代理路由，但也有人指出自动解析可能依赖浏览器，操作系统和公共 DNS 的支持并不一致。</p>
+<p>3. <strong>TRELLIS.3：面向智能体时代的统一三维生成模型</strong><br/>TRELLIS.3无需变分自编码器，直接在显式几何场上进行流匹配，将整体建模、局部编辑、细节精修和零件生成统一为指定区域内的几何生成任务。创作者或智能体可在推理时检查结果、组合操作，逐步修复模型或扩展场景。<br/><a href="https://news.ycombinator.com/item?id=51148915">HN讨论</a> · <a href="https://microsoft.github.io/TRELLIS.3/">原文</a></p>
+<p>HN评论总结：评论者分享了用AI制作定制打印品和游戏角色的经验，也有人指出新模型尚未公布权重，生成资产通常仍需优化面数和几何细节。</p>
+<p>4. <strong>陶氏化学向密西西比河排放疑似致癌物，污染总量创近30年纪录</strong><br/>调查发现，陶氏化学路易斯安那州工厂于2024年向空气和密西西比河违法排放逾40吨疑似致癌物1,4-二噁烷。下游约百万人依赖河水饮用，常规水处理无法去除该物质，监管部门却未评估影响，反而放宽了工厂的空气排放上限。<br/><a href="https://news.ycombinator.com/item?id=51143406">HN讨论</a> · <a href="https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/">原文</a></p>
+<p>HN评论总结：评论者普遍认为污染处罚过轻，有人主张追究刑事责任，也有人追问监管机构收到通报后为何长期未跟进，呼吁提高政府透明度。</p>
+<p>5. <strong>如果软件发展的瓶颈是需求，而非供给呢？</strong><br/>作者援引应用商店数据指出，新增应用数量加速增长，用户下载量和使用量却几乎没有变化。有限的用户注意力可能才是软件创造价值的瓶颈，大语言模型也无法凭空制造需求。与其继续优化智能体和代码生成流程，不如找出尚未满足的需求和值得解决的问题。<br/><a href="https://news.ycombinator.com/item?id=51147917">HN讨论</a> · <a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/">原文</a></p>
+<p>HN评论总结：评论者认为消费应用确实受注意力限制，但企业提效和个人定制软件仍有大量需求，应用商店数据不足以代表整个软件市场。</p>
+<p>6. <strong>问 HN：当人工智能取代开发者时，你会转行做什么？</strong><br/>发帖人时隔十一个月再次向社区提出职业选择问题：如果人工智能取代软件开发者，大家会转向什么职业？帖子附上此前同一问题的讨论入口，方便读者对照两次讨论，了解开发者对职业前景及转行选择的看法是否发生变化。<br/><a href="https://news.ycombinator.com/item?id=51146328">HN讨论</a> · <a href="https://news.ycombinator.com/item?id=51146328">原文</a></p>
+<p>HN评论总结：有人认为创造力和澄清模糊需求的能力仍有价值，也有人认为脑力与体力工作都难逃自动化，转行未必能规避风险。</p>
+<p>7. <strong>硅谷对人工智能的痴迷酷似宗教（2024年）</strong><br/>作者以谷歌前工程师创办的人工智能教会、设想未来超级智能惩罚不信者的罗科蛇怪思想实验，以及将技术奇点等同于死者复活的摩门教超人类主义为例，指出科技圈反复借用传统宗教叙事，反映人类面对死亡与未知未来时寻求掌控和慰藉的心理。<br/><a href="https://news.ycombinator.com/item?id=51147543">HN讨论</a> · <a href="https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/">原文</a></p>
+<p>HN评论总结：有评论认为世俗价值观和群体活动也具有宗教色彩，作者自身亦不例外，另有人质疑将技术进步的预测等同于信仰全能造物主是混淆概念。</p>
+<p>8. <strong>HN 用户提醒：Anthropic 个人账户无法更换绑定邮箱</strong><br/>发帖人的伴侣被邮件服务商锁定账户后，才发现仍在付费订阅的Claude个人账户无法更换绑定邮箱。客服机器人建议导出数据、取消订阅、删除旧账户并注册新账户，但导出信息仍会发往无法访问的邮箱，暴露了单一邮箱绑定带来的账户恢复风险。<br/><a href="https://news.ycombinator.com/item?id=51145835">HN讨论</a> · <a href="https://news.ycombinator.com/item?id=51145835">原文</a></p>
+<p>HN评论总结：有评论认为隐私法规可能要求平台更正邮箱，也有人指出导出数据无法直接恢复到新账户，团队成员则表示改动涉及计费、身份验证和反欺诈，将讨论能否加快推进。</p>
+<p>9. <strong>问 HN：你用哪些工具避免被 AI 供应商锁定？</strong><br/>发帖者认为，AI 编程智能体已成为企业不可或缺的基础设施，而 Anthropic 近期的风波凸显了依赖单一供应商的风险。面对模型快速迭代、开放权重模型可能遭禁及行业泡沫破裂等不确定性，他征集能减少供应商依赖的工具和模型。<br/><a href="https://news.ycombinator.com/item?id=51147014">HN讨论</a> · <a href="https://news.ycombinator.com/item?id=51147014">原文</a></p>
+<p>HN评论总结：有人推荐自建智能体框架、统一配置及自托管服务，有人认为应培养随时切换工具的能力，也有人质疑 AI 已不可或缺这一前提。</p>
+<p>10. <strong>告知 HN：Travis CI 在线平台将于 2027 年 6 月底停运</strong><br/>一名长期用户分享了收到的 Travis CI 客户通知。团队表示，由于市场竞争格局发生显著变化，决定停止运营在线持续集成与持续交付平台。服务将在2027年6月30日之后停止提供，在此之前维持正常运行，用户可据此安排迁移。<br/><a href="https://news.ycombinator.com/item?id=51150413">HN讨论</a> · <a href="https://news.ycombinator.com/item?id=51150413">原文</a></p>
+<p>HN评论总结：多位开发者感谢其早年对开源项目的支持，怀念独特的界面和使用体验，也有人探讨市场竞争加剧及大模型降低迁移门槛对厂商的影响。</p>
+<p><a href="https://github.com/headllines/hackernews-daily/issues/2369">GitHub 第2369期</a></p>
+<p>原文阅读覆盖 10/10，未读编号：无；评论读取覆盖 10/10，未读编号：无。评论仅代表抽样评论者观点。</p>]]></content:encoded>
+</item>
 <item>
 <title>HN午报｜第2368期｜2027年1月1日</title>
 <link>https://loveely7.github.io/hermes-feeds/hn.html#2027-01-01-hn2368</link>
